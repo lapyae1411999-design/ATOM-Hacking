@@ -74,8 +74,6 @@ with shelve.open("DATA") as d:
 print(f"[*]\033[33mPhone number: {Msisdn}\033[0m\n")
 
 print("Your information has been saved.\n")
-print(data2)
-
     
     
 
