@@ -11,7 +11,7 @@ else:
 print("Loading...🔄")
 import Dashboard
 print("_" * 25 + "\n")
-choice = input("1: Log in (Please use ATOM internet)\n2: Play (Toh Toh)\n0: exit\n\nchoice: ")
+choice = input("1: Log in (Please use ATOM internet)\n2: Play (City Run)\n0: exit\n\nchoice: ")
 if (choice == "1"):
     import Login
 elif (choice == "0"):
